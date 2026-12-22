@@ -45,7 +45,7 @@ Build and run the production image from the project directory:
 
 ```bash
 docker build -t hatecoffee-3d .
-docker run --rm -p 8080:80 hatecoffee-3d
+docker run --rm -p 8081:80 hatecoffee-3d
 ```
 
 Visit `http://localhost:8081`. The image builds the app with Node.js and serves the static output with Nginx, including a fallback for single-page app routes.
