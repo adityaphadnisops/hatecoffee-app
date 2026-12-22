@@ -1,0 +1,46 @@
+# Node/Vite/React TypeScript .gitignore
+
+# dependencies
+node_modules/
+
+# production
+dist/
+build/
+
+# local env files
+.env
+.env.local
+.env.*.local
+
+# testing
+coverage/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Vite/parcel/cache
+.parcel-cache/
+.vite/
+.cache/
+
+# Docker
+dist.tar
+# keep project documentation out of the repo when requested
+PROJECT_DOCUMENTATION.md
+ALL_CODE_BUNDLE.md

@@ -1,0 +1,2 @@
+import { motion } from "framer-motion";
+export default function Intro(){return <section className="intro" id="story"><div className="intro-label"><span>01</span> THE HATECOFFEE PHILOSOPHY</div><motion.div className="intro-copy" initial={{opacity:0,y:40}} whileInView={{opacity:1,y:0}} viewport={{once:true}}><p>We don't make coffee<br/><em>for everyone.</em></p><p className="muted">We make it for people who notice the difference. Obsess over the details. And think an ordinary cup is a missed opportunity.</p></motion.div></section>}

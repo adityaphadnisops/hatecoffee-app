@@ -1,0 +1,2 @@
+import { motion } from "framer-motion";
+export default function Testimonials(){return <section className="quotes" id="journal"><p className="eyebrow">05 · WORD ON THE STREET</p><motion.blockquote initial={{opacity:0,y:30}} whileInView={{opacity:1,y:0}} viewport={{once:true}}>“Probably the best coffee I've made at home. And I've made a <em>lot</em>.”</motion.blockquote><div className="quote-by">— RAHUL M. · HOME BREWER</div></section>}

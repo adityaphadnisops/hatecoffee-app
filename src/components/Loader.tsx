@@ -1,0 +1,2 @@
+import { motion } from "framer-motion";
+export default function Loader(){return <motion.div className="loader" initial={{opacity:1}} exit={{opacity:0}}><div className="loader-logo">HATE<span>COFFEE</span></div><div className="loader-line"><motion.i initial={{scaleX:0}} animate={{scaleX:1}} transition={{duration:1.2,ease:"easeInOut"}}/></div><p>ROASTING THE EXPERIENCE</p></motion.div>}
